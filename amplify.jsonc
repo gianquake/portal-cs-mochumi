@@ -1,0 +1,8 @@
+
+{
+  "name": "portal-cs-mochumi",
+  "deploy": {
+    "build": "mkdir -p dist && cp -R *.html css img js dist/",
+    "output_directory": "dist"
+  }
+}
